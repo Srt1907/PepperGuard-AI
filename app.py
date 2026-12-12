@@ -4,7 +4,7 @@ import tensorflow as tf
 import numpy as np
 from PIL import Image
 
-MODEL_PATH = "/content/drive/MyDrive/PepperGuard_AI/best_model.keras"
+MODEL_PATH = "best_model.keras"
 
 CLASS_NAMES = [
     "PepperBell_Bacterial Spot",
